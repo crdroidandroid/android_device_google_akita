@@ -1,0 +1,24 @@
+[
+  {
+    "repository": "crdroidandroid/android_device_google_akita-kernels",
+    "target_path": "device/google/akita-kernels"
+  },
+  {
+    "repository": "crdroidandroid/android_device_google_zuma",
+    "target_path": "device/google/zuma"
+  },
+  {
+    "repository": "crdroidandroid/android_vendor_bcr",
+    "target_path": "vendor/bcr"
+  },
+  {
+    "repository": "crdroidandroid/proprietary_vendor_google_camera",
+    "target_path": "vendor/google/camera",
+    "remote": "crdroid-gitlab"
+  },
+  {
+    "repository": "TheMuppets/proprietary_vendor_google_akita",
+    "target_path": "vendor/google/akita",
+    "branch": "lineage-24.0"
+  }
+]
